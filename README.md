@@ -92,11 +92,3 @@ npm run dev
 ```bash
 npm run build
 ```
-
----
-
-## 🌟 Team Members
-- **Lead React Architect**: Antigravity AI
-- **Chief UX Designer**: Antigravity AI
-- **Cybernetic System Integration**: Antigravity AI
-- **Operator (User)**: Chief Smart City Operations Officer
